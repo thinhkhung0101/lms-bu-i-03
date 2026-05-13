@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện Đăng nhập TVU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial,  Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-card {
+            background: #fff;
+            padding: 35px 30px;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 110px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            line-height: 0.5;
+            letter-spacing: -0.2;
+        }
+
+        .input-group {
+            display: flex;
+            margin-bottom: 15px;
+        }
+
+        .input-group input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-right: none;
+            border-radius: 4px 0 0 4px;
+            outline: none;
+        }
+
+        .icon-box {
+            background: #e9ecef;
+            width: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ced4da;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* --- PHẦN QUAN TRỌNG: CĂN CHỈNH HÀNG NGANG --- */
+        .options-row {
+            display: flex;
+            justify-content: space-between; /* Đẩy 2 phần tử về 2 phía */
+            align-items: center;           /* Căn giữa theo chiều dọc */
+            margin: 20px 0;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .remember-me input {
+            margin-right: 8px;
+            width: 18px;
+            height: 18px;
+        }
+
+        .btn-login {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 90px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* -------------------------------------------- */
+
+        .btn-full {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 2px;
+            color: white;
+            font-weight: bold;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        .btn-student { background-color: #007bff; }
+        .btn-teacher { background-color: #dc3545; }
+
+        .forgot-pw {
+            display: block;
+            text-align: left;
+            color: #007bff;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <img src="logo TVU.png" alt="Logo TVU" class="logo">
+        <h3>PHẦN MỀM TIN HỌC</h3>
+        <div class="subtitle">ĐÁNH GIÁ KẾT QUẢ RÈN LUYỆN CHO SINH VIÊN CHÍNH QUY</div> 
+        <div class="subtitle">TẠI ĐẠI HỌC TRÀ VINH</div>
+
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Email">
+                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+            </div>
+
+            <div class="input-group">
+                <input type="password" placeholder="Mật khẩu">
+                <div class="icon-box"><i class="fa-solid fa-lock"></i></div>
+            </div>
+
+            <!-- Khu vực Nhớ mật khẩu và Đăng nhập trên cùng 1 hàng -->
+            <div class="options-row">
+                <label class="remember-me">
+                    <input type="checkbox"> Nhớ mật khẩu
+                </label>
+                <button type="submit" class="btn-login">Đăng nhập</button>
+            </div>
+
+            <button type="button" class="btn-full btn-student">Sinh viên (Đăng nhập bằng Email Microsoft)</button>
+            <button type="button" class="btn-full btn-teacher">Giảng viên (Đăng nhập bằng Email TVU)</button>
+
+            <a href="#" class="forgot-pw">Quên mật khẩu?</a>
+        </form>
+    </div>
+
+</body>
+</html>
